@@ -1,20 +1,20 @@
 {
-  "name": "boxlite",
-  "package": "boxlite",
-  "version": "1.0.0",
-  "title": "مكتبة boxlite — مكتبة boxlite للغة APL للغة APL",
-  "description": "مكتبة boxlite للغة APL. كلمات عربية للغة APL تلف حزمة boxlite.",
-  "entry": "boxlite_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boxlite"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boxlite"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boxlite"
+ "name": "boxlite",
+ "package": "boxlite",
+ "version": "1.0.0",
+ "title": "مكتبة boxlite للغة APL",
+ "description": "مكتبة boxlite للغة APL. كلمات عربية للغة APL تلف حزمة boxlite.",
+ "entry": "boxlite_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boxlite"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boxlite"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boxlite"
 }
