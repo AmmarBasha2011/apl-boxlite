@@ -3,7 +3,7 @@
  "package": "boxlite",
  "version": "1.0.0",
  "title": "مكتبة boxlite للغة APL",
- "description": "مكتبة boxlite للغة APL. كلمات عربية للغة APL تلف حزمة boxlite.",
+ "description": "وقت تشغيل Boxlite بأسماء عربية: الوكلاء وإعداداتهم وإغلاقهم.",
  "entry": "boxlite_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
